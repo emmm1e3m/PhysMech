@@ -1,16 +1,16 @@
-# Operation Selection and Cross-Problem Transfer in Language Models Applying Physical Laws
+# Operation Selection and Cross-Problem Transfer in Single-Step Applications of Physical Laws by Language Models
 
-**语言模型应用物理规律时的运算选择与跨题迁移**
+**语言模型单步应用物理规律时的运算选择与跨题迁移**
 
 Tingyu Zhang and Yan Cen · Fudan University
 
-[English manuscript (PDF)](main_en.pdf) · [中文论文（PDF）](main_zh.pdf) · [Reproducibility archive / 复现包（ZIP）](https://github.com/emmm1e3m/PhysMech/releases/download/v1.0.0/source_and_figure_data.zip)
+[English manuscript (PDF)](main_en.pdf) · [中文论文（PDF）](main_zh.pdf) · [Reproducibility archive for v1.0.0 / 旧版复现包（ZIP）](https://github.com/emmm1e3m/PhysMech/releases/download/v1.0.0/source_and_figure_data.zip)
 
 This study examines whether six language models can use the operation selected for one physics problem to compute a result from the values in another. We measure both shifts in operation selection preference and changes in complete numerical answers.
 
 我们在六个语言模型上检验一道物理题中的运算线索能否用于另一题的数值，并分别考察运算选择偏好与完整数值答案的变化。
 
-## Reproduce the tables and figures / 复现表格与插图
+## Reproduce the tables and figures in v1.0.0 / 复现 v1.0.0 的表格与插图
 
 Download the [release archive](https://github.com/emmm1e3m/PhysMech/releases/tag/v1.0.0) and extract it. From the extracted directory, run the following commands with Python 3.10 or later. They use saved model outputs and run on CPU.
 
